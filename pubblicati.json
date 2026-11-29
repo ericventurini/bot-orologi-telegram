@@ -292,7 +292,9 @@
     "D1 Milano:15152329490802",
     "Ferrari Luca Gioielli:16607890866525",
     "Ferrari Luca Gioielli:15972732764509",
-    "D1 Milano:15152328966514"
+    "D1 Milano:15152328966514",
+    "Ferrari Luca Gioielli:15972830642525",
+    "D1 Milano:15152327098738"
   ],
   "radar_stock": {
     "D1 Milano:15310840234354": true,
@@ -337,7 +339,7 @@
     "D1 Milano:15074187739506": true,
     "D1 Milano:15074187706738": true,
     "D1 Milano:15074187673970": false,
-    "D1 Milano:15074188919154": true,
+    "D1 Milano:15074188919154": false,
     "D1 Milano:15074188886386": true,
     "D1 Milano:14668800819570": false,
     "D1 Milano:6792670150728": true,
@@ -1365,8 +1367,8 @@
     "Orafo La Morgia"
   ],
   "ultime_marche": [
-    "d1 milano",
     "festina",
+    "d1 milano",
     "festina",
     "d1 milano"
   ]
