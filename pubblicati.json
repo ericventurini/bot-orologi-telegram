@@ -307,7 +307,8 @@
     "Ferrari Luca Gioielli:15969513341277",
     "Ferrari Luca Gioielli:15972665393501",
     "D1 Milano:15022269137266",
-    "D1 Milano:6792670150728"
+    "D1 Milano:6792670150728",
+    "Ferrari Luca Gioielli:16732747170141"
   ],
   "radar_stock": {
     "D1 Milano:15310840234354": true,
@@ -1369,7 +1370,8 @@
     "Ferrari Luca Gioielli:16729741394269": true,
     "Ferrari Luca Gioielli:16729728844125": true,
     "Ferrari Luca Gioielli:16729651577181": true,
-    "Ferrari Luca Gioielli:16729761907037": true
+    "Ferrari Luca Gioielli:16729761907037": true,
+    "Ferrari Luca Gioielli:16732747170141": true
   },
   "radar_inizializzati": [
     "2B Gioielli",
@@ -1381,8 +1383,8 @@
   ],
   "ultime_marche": [
     "festina",
-    "festina",
     "d1 milano",
-    "d1 milano"
+    "d1 milano",
+    "hamilton"
   ]
 }
