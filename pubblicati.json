@@ -304,7 +304,9 @@
     "D1 Milano:15152309961074",
     "Ferrari Luca Gioielli:16523484365149",
     "D1 Milano:15152326803826",
-    "Ferrari Luca Gioielli:15969513341277"
+    "Ferrari Luca Gioielli:15969513341277",
+    "Ferrari Luca Gioielli:15972665393501",
+    "D1 Milano:15022269137266"
   ],
   "radar_stock": {
     "D1 Milano:15310840234354": true,
@@ -1379,7 +1381,7 @@
   "ultime_marche": [
     "d1 milano",
     "festina",
-    "d1 milano",
-    "festina"
+    "festina",
+    "d1 milano"
   ]
 }
