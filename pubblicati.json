@@ -312,7 +312,9 @@
     "Ferrari Luca Gioielli:16732747170141",
     "D1 Milano:14935730651506",
     "Ferrari Luca Gioielli:16736337494365",
-    "Ferrari Luca Gioielli:16736418038109"
+    "Ferrari Luca Gioielli:16736418038109",
+    "Ferrari Luca Gioielli:16736672973149",
+    "D1 Milano:15356558147954"
   ],
   "radar_stock": {
     "D1 Milano:15310840234354": true,
@@ -1380,7 +1382,11 @@
     "Ferrari Luca Gioielli:16736391692637": true,
     "Ferrari Luca Gioielli:16736360825181": true,
     "Ferrari Luca Gioielli:16736337494365": true,
-    "Ferrari Luca Gioielli:16736310133085": true
+    "Ferrari Luca Gioielli:16736310133085": true,
+    "Ferrari Luca Gioielli:16736731267421": true,
+    "Ferrari Luca Gioielli:16736725795165": true,
+    "Ferrari Luca Gioielli:16736672973149": true,
+    "D1 Milano:15356558147954": true
   },
   "radar_inizializzati": [
     "2B Gioielli",
@@ -1391,9 +1397,9 @@
     "Orafo La Morgia"
   ],
   "ultime_marche": [
-    "hamilton",
-    "d1 milano",
     "casio",
-    "citizen"
+    "citizen",
+    "casio",
+    "d1 milano"
   ]
 }
