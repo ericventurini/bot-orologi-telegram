@@ -321,7 +321,8 @@
     "Ferrari Luca Gioielli:16739105243485",
     "Ferrari Luca Gioielli:16741211799901",
     "Ferrari Luca Gioielli:16742929334621",
-    "Ferrari Luca Gioielli:16522161520989"
+    "Ferrari Luca Gioielli:16522161520989",
+    "Orafo La Morgia:9167917908297"
   ],
   "radar_stock": {
     "D1 Milano:15310840234354": true,
@@ -1100,7 +1101,7 @@
     "Ferrari Luca Gioielli:16518997279069": true,
     "Ferrari Luca Gioielli:16518926631261": true,
     "Ferrari Luca Gioielli:16518887440733": false,
-    "Ferrari Luca Gioielli:16518865748317": true,
+    "Ferrari Luca Gioielli:16518865748317": false,
     "Ferrari Luca Gioielli:16518679822685": true,
     "Ferrari Luca Gioielli:16518636372317": true,
     "Ferrari Luca Gioielli:16518626607453": true,
@@ -1124,7 +1125,7 @@
     "Ferrari Luca Gioielli:16130768372061": false,
     "Ferrari Luca Gioielli:16130737996125": true,
     "Ferrari Luca Gioielli:16130701132125": false,
-    "Ferrari Luca Gioielli:16130678391133": true,
+    "Ferrari Luca Gioielli:16130678391133": false,
     "Ferrari Luca Gioielli:16130642968925": false,
     "Ferrari Luca Gioielli:16130550563165": false,
     "Ferrari Luca Gioielli:16130482045277": true,
@@ -1378,7 +1379,7 @@
     "Ferrari Luca Gioielli:16729549144413": true,
     "Ferrari Luca Gioielli:16553087336797": false,
     "Ferrari Luca Gioielli:16553041461597": false,
-    "Ferrari Luca Gioielli:16552871625053": true,
+    "Ferrari Luca Gioielli:16552871625053": false,
     "Ferrari Luca Gioielli:16729561137501": true,
     "Ferrari Luca Gioielli:16729741394269": true,
     "Ferrari Luca Gioielli:16729728844125": true,
@@ -1404,7 +1405,9 @@
     "Ferrari Luca Gioielli:16739086401885": true,
     "Ferrari Luca Gioielli:16741298930013": true,
     "Ferrari Luca Gioielli:16741211799901": true,
-    "Ferrari Luca Gioielli:16742929334621": true
+    "Ferrari Luca Gioielli:16742929334621": true,
+    "Orafo La Morgia:8357492228425": false,
+    "Orafo La Morgia:9167917908297": true
   },
   "radar_inizializzati": [
     "2B Gioielli",
@@ -1415,9 +1418,9 @@
     "Orafo La Morgia"
   ],
   "ultime_marche": [
-    "d1 milano",
     "tissot",
     "citizen",
-    "casio"
+    "casio",
+    "seiko"
   ]
 }
