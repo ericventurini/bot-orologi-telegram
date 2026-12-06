@@ -324,7 +324,8 @@
     "Ferrari Luca Gioielli:16522161520989",
     "Orafo La Morgia:9167917908297",
     "Orafo La Morgia:10292116128073",
-    "Orafo La Morgia:7917606699235"
+    "Orafo La Morgia:7917606699235",
+    "Ferrari Luca Gioielli:16736360825181"
   ],
   "radar_stock": {
     "D1 Milano:15310840234354": true,
@@ -1390,7 +1391,7 @@
     "Ferrari Luca Gioielli:16732747170141": true,
     "Ferrari Luca Gioielli:16736418038109": true,
     "Ferrari Luca Gioielli:16736391692637": true,
-    "Ferrari Luca Gioielli:16736360825181": false,
+    "Ferrari Luca Gioielli:16736360825181": true,
     "Ferrari Luca Gioielli:16736337494365": true,
     "Ferrari Luca Gioielli:16736310133085": true,
     "Ferrari Luca Gioielli:16736731267421": true,
@@ -1423,9 +1424,9 @@
     "Orafo La Morgia"
   ],
   "ultime_marche": [
-    "casio",
     "seiko",
     "seiko",
-    "seiko"
+    "seiko",
+    "casio"
   ]
 }
