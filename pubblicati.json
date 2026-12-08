@@ -974,7 +974,7 @@
     "2B Gioielli:8373087142225": false,
     "2B Gioielli:8373086323025": true,
     "2B Gioielli:8373086093649": false,
-    "2B Gioielli:8026043810031": false,
+    "2B Gioielli:8026043810031": true,
     "2B Gioielli:8005816778991": false,
     "2B Gioielli:8005815468271": false,
     "2B Gioielli:8005814780143": false,
@@ -1427,7 +1427,7 @@
   "ultime_marche": [
     "seiko",
     "seiko",
-    "seiko",
-    "casio"
+    "casio",
+    "citizen"
   ]
 }
