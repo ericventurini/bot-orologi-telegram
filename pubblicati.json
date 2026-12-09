@@ -334,7 +334,8 @@
     "Ferrari Luca Gioielli:16749714309469",
     "Ferrari Luca Gioielli:16750124466525",
     "Iannicelli 1872:15698917687680",
-    "Ferrari Luca Gioielli:16750245577053"
+    "Ferrari Luca Gioielli:16750245577053",
+    "Iannicelli 1872:15535441740160"
   ],
   "radar_stock": {
     "D1 Milano:15310840234354": true,
@@ -1428,7 +1429,8 @@
     "Ferrari Luca Gioielli:16750173978973": true,
     "Ferrari Luca Gioielli:16750124466525": true,
     "Ferrari Luca Gioielli:16750245577053": true,
-    "Ferrari Luca Gioielli:16750219690333": true
+    "Ferrari Luca Gioielli:16750219690333": true,
+    "Iannicelli 1872:15535441740160": true
   },
   "radar_inizializzati": [
     "2B Gioielli",
@@ -1440,8 +1442,8 @@
   ],
   "ultime_marche": [
     "casio",
-    "casio",
     "tudor",
-    "casio"
+    "casio",
+    "longines"
   ]
 }
