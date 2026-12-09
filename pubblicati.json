@@ -327,14 +327,15 @@
     "Orafo La Morgia:9167917908297",
     "Orafo La Morgia:10292116128073",
     "Orafo La Morgia:7917606699235",
-    "Ferrari Luca Gioielli:16736360825181"
+    "Ferrari Luca Gioielli:16736360825181",
+    "D1 Milano:15074188460402"
   ],
   "radar_stock": {
     "D1 Milano:15310840234354": true,
     "D1 Milano:15310840037746": true,
     "D1 Milano:15310839808370": true,
     "D1 Milano:15057312842098": false,
-    "D1 Milano:15213019791730": false,
+    "D1 Milano:15213019791730": true,
     "D1 Milano:15152343449970": false,
     "D1 Milano:15152334209394": true,
     "D1 Milano:15152331981170": true,
@@ -352,7 +353,7 @@
     "D1 Milano:15074188591474": true,
     "D1 Milano:15074188558706": true,
     "D1 Milano:15074188493170": true,
-    "D1 Milano:15074188460402": false,
+    "D1 Milano:15074188460402": true,
     "D1 Milano:15074188427634": false,
     "D1 Milano:15074188394866": true,
     "D1 Milano:15074188329330": true,
@@ -366,7 +367,7 @@
     "D1 Milano:15074188001650": false,
     "D1 Milano:15074187936114": true,
     "D1 Milano:15074187903346": true,
-    "D1 Milano:15074187870578": false,
+    "D1 Milano:15074187870578": true,
     "D1 Milano:15074187837810": true,
     "D1 Milano:15074187772274": true,
     "D1 Milano:15074187739506": true,
@@ -382,7 +383,7 @@
     "D1 Milano:14935733207410": false,
     "D1 Milano:14935733240178": true,
     "D1 Milano:14935733272946": true,
-    "D1 Milano:14935730651506": false,
+    "D1 Milano:14935730651506": true,
     "D1 Milano:14988904563058": true,
     "D1 Milano:14935731011954": false,
     "D1 Milano:14935730880882": true,
@@ -1399,7 +1400,7 @@
     "Ferrari Luca Gioielli:16736731267421": true,
     "Ferrari Luca Gioielli:16736725795165": true,
     "Ferrari Luca Gioielli:16736672973149": true,
-    "D1 Milano:15356558147954": false,
+    "D1 Milano:15356558147954": true,
     "Ferrari Luca Gioielli:16738552742237": false,
     "Ferrari Luca Gioielli:16738529444189": true,
     "Ferrari Luca Gioielli:16738476786013": true,
@@ -1427,8 +1428,8 @@
   ],
   "ultime_marche": [
     "seiko",
-    "seiko",
     "casio",
-    "citizen"
+    "citizen",
+    "d1 milano"
   ]
 }
