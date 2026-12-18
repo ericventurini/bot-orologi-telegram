@@ -352,7 +352,8 @@
     "D1 Milano:14935733272946",
     "Ferrari Luca Gioielli:16760547836253",
     "Gioielleria Petrillo:9381107466564",
-    "Orafo La Morgia:10612131234121"
+    "Orafo La Morgia:10612131234121",
+    "Gioielleria Petrillo:9383495500100"
   ],
   "radar_stock": {
     "D1 Milano:15310840234354": true,
@@ -1457,7 +1458,8 @@
     "Orafo La Morgia:10604955074889": true,
     "Ferrari Luca Gioielli:16760547836253": true,
     "Gioielleria Petrillo:9381107466564": true,
-    "Orafo La Morgia:10612131234121": true
+    "Orafo La Morgia:10612131234121": true,
+    "Gioielleria Petrillo:9383495500100": true
   },
   "radar_inizializzati": [
     "2B Gioielli",
@@ -1468,9 +1470,9 @@
     "Orafo La Morgia"
   ],
   "ultime_marche": [
-    "d1 milano",
     "citizen",
     "bulova",
-    "hamilton"
+    "hamilton",
+    "bulova"
   ]
 }
