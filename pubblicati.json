@@ -350,7 +350,8 @@
     "Iannicelli 1872:15546583810432",
     "D1 Milano:14935733272946",
     "Ferrari Luca Gioielli:16760547836253",
-    "Gioielleria Petrillo:9381107466564"
+    "Gioielleria Petrillo:9381107466564",
+    "Orafo La Morgia:10612131234121"
   ],
   "radar_stock": {
     "D1 Milano:15310840234354": true,
@@ -428,7 +429,7 @@
     "Orafo La Morgia:10183140245833": false,
     "Orafo La Morgia:9886630609225": true,
     "Orafo La Morgia:10549805351241": false,
-    "Orafo La Morgia:9116173533513": true,
+    "Orafo La Morgia:9116173533513": false,
     "Orafo La Morgia:8645255758153": true,
     "Orafo La Morgia:9666388066633": true,
     "Orafo La Morgia:9407073550665": true,
@@ -1454,7 +1455,8 @@
     "Ferrari Luca Gioielli:16754002493789": true,
     "Orafo La Morgia:10604955074889": true,
     "Ferrari Luca Gioielli:16760547836253": true,
-    "Gioielleria Petrillo:9381107466564": true
+    "Gioielleria Petrillo:9381107466564": true,
+    "Orafo La Morgia:10612131234121": true
   },
   "radar_inizializzati": [
     "2B Gioielli",
@@ -1465,9 +1467,9 @@
     "Orafo La Morgia"
   ],
   "ultime_marche": [
-    "tudor",
     "d1 milano",
     "citizen",
-    "bulova"
+    "bulova",
+    "hamilton"
   ]
 }
