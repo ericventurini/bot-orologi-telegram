@@ -357,7 +357,8 @@
     "Ferrari Luca Gioielli:15931439776093",
     "Ferrari Luca Gioielli:16766715134301",
     "Ferrari Luca Gioielli:16766743970141",
-    "Ferrari Luca Gioielli:16767000740189"
+    "Ferrari Luca Gioielli:16767000740189",
+    "Ferrari Luca Gioielli:16770323120477"
   ],
   "radar_stock": {
     "D1 Milano:15310840234354": true,
@@ -536,7 +537,7 @@
     "Orafo La Morgia:9860728684873": true,
     "Orafo La Morgia:9611913920841": true,
     "Orafo La Morgia:9936195453257": false,
-    "Orafo La Morgia:10455344054601": true,
+    "Orafo La Morgia:10455344054601": false,
     "Orafo La Morgia:10455375577417": false,
     "Orafo La Morgia:10455400874313": false,
     "Orafo La Morgia:10455428530505": true,
@@ -1442,7 +1443,7 @@
     "Ferrari Luca Gioielli:16741211799901": true,
     "Ferrari Luca Gioielli:16742929334621": false,
     "Orafo La Morgia:8357492228425": false,
-    "Orafo La Morgia:9167917908297": true,
+    "Orafo La Morgia:9167917908297": false,
     "Orafo La Morgia:7686052806883": false,
     "Orafo La Morgia:10292116128073": true,
     "Orafo La Morgia:7917606699235": false,
@@ -1469,7 +1470,16 @@
     "Ferrari Luca Gioielli:16766692753757": true,
     "Ferrari Luca Gioielli:16766743970141": true,
     "Ferrari Luca Gioielli:16766776508765": true,
-    "Ferrari Luca Gioielli:16767000740189": true
+    "Ferrari Luca Gioielli:16767000740189": true,
+    "Ferrari Luca Gioielli:16770331640157": true,
+    "Ferrari Luca Gioielli:16770329805149": true,
+    "Ferrari Luca Gioielli:16770323120477": true,
+    "Ferrari Luca Gioielli:16770314600797": true,
+    "Ferrari Luca Gioielli:16770313584989": true,
+    "Ferrari Luca Gioielli:16770308112733": true,
+    "Ferrari Luca Gioielli:16770298970461": true,
+    "Ferrari Luca Gioielli:16770216657245": true,
+    "Ferrari Luca Gioielli:16770196996445": true
   },
   "radar_inizializzati": [
     "2B Gioielli",
@@ -1481,8 +1491,8 @@
   ],
   "ultime_marche": [
     "casio",
-    "casio",
     "seiko",
-    "d1 milano"
+    "d1 milano",
+    "longines"
   ]
 }
