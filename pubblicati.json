@@ -373,7 +373,7 @@
     "D1 Milano:15152343449970": false,
     "D1 Milano:15152334209394": false,
     "D1 Milano:15152331981170": false,
-    "D1 Milano:15152329490802": false,
+    "D1 Milano:15152329490802": true,
     "D1 Milano:15152328966514": true,
     "D1 Milano:15152327098738": true,
     "D1 Milano:15152326803826": true,
@@ -406,7 +406,7 @@
     "D1 Milano:15074187772274": true,
     "D1 Milano:15074187739506": true,
     "D1 Milano:15074187706738": true,
-    "D1 Milano:15074187673970": false,
+    "D1 Milano:15074187673970": true,
     "D1 Milano:15074188919154": false,
     "D1 Milano:15074188886386": true,
     "D1 Milano:14668800819570": false,
@@ -414,10 +414,10 @@
     "D1 Milano:15022269137266": true,
     "D1 Milano:14668803768690": true,
     "D1 Milano:6861629980744": true,
-    "D1 Milano:14935733207410": false,
+    "D1 Milano:14935733207410": true,
     "D1 Milano:14935733240178": true,
     "D1 Milano:14935733272946": false,
-    "D1 Milano:14935730651506": true,
+    "D1 Milano:14935730651506": false,
     "D1 Milano:14988904563058": true,
     "D1 Milano:14935731011954": false,
     "D1 Milano:14935730880882": true,
@@ -1499,9 +1499,9 @@
     "Orafo La Morgia"
   ],
   "ultime_marche": [
-    "bulova",
     "longines",
     "tissot",
+    "d1 milano",
     "d1 milano"
   ]
 }
