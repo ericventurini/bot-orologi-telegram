@@ -362,7 +362,9 @@
     "Ferrari Luca Gioielli:16770323120477",
     "Gioielleria Petrillo:9379692675396",
     "Ferrari Luca Gioielli:16774538035549",
-    "Orafo La Morgia:8730072383817"
+    "Orafo La Morgia:8730072383817",
+    "Orafo La Morgia:9870065467721",
+    "Orafo La Morgia:10341379768649"
   ],
   "radar_stock": {
     "D1 Milano:15310840234354": true,
@@ -1363,7 +1365,7 @@
     "Iannicelli 1872:15699049415040": false,
     "Iannicelli 1872:15698917032320": true,
     "Iannicelli 1872:15546583875968": true,
-    "Iannicelli 1872:15546583810432": true,
+    "Iannicelli 1872:15546583810432": false,
     "Iannicelli 1872:15546583286144": true,
     "Iannicelli 1872:15546579485056": true,
     "Iannicelli 1872:15546579452288": false,
@@ -1374,7 +1376,7 @@
     "Iannicelli 1872:15546579059072": false,
     "Iannicelli 1872:15212476989824": true,
     "Iannicelli 1872:15212161925504": false,
-    "Iannicelli 1872:15212161499520": true,
+    "Iannicelli 1872:15212161499520": false,
     "Iannicelli 1872:15212161761664": false,
     "Iannicelli 1872:15698917065088": false,
     "Iannicelli 1872:15698917228928": false,
@@ -1488,7 +1490,15 @@
     "Ferrari Luca Gioielli:16774544752989": true,
     "Ferrari Luca Gioielli:16774538035549": true,
     "Ferrari Luca Gioielli:16774521225565": true,
-    "Orafo La Morgia:8730072383817": true
+    "Orafo La Morgia:8730072383817": true,
+    "Orafo La Morgia:8730066157897": false,
+    "Orafo La Morgia:9148453290313": true,
+    "Orafo La Morgia:10341141414217": false,
+    "Orafo La Morgia:10341272518985": true,
+    "Orafo La Morgia:10341274714441": true,
+    "Orafo La Morgia:10341379768649": true,
+    "Orafo La Morgia:10341388419401": true,
+    "Orafo La Morgia:9870065467721": true
   },
   "radar_inizializzati": [
     "2B Gioielli",
@@ -1499,9 +1509,9 @@
     "Orafo La Morgia"
   ],
   "ultime_marche": [
-    "longines",
-    "tissot",
     "d1 milano",
-    "d1 milano"
+    "d1 milano",
+    "hamilton",
+    "festina"
   ]
 }
