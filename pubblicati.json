@@ -366,7 +366,8 @@
     "Orafo La Morgia:9870065467721",
     "Orafo La Morgia:10341379768649",
     "Orafo La Morgia:10341388419401",
-    "Orafo La Morgia:10341274714441"
+    "Orafo La Morgia:10341274714441",
+    "Orafo La Morgia:10341272518985"
   ],
   "radar_stock": {
     "D1 Milano:15310840234354": true,
@@ -1404,7 +1405,7 @@
     "Iannicelli 1872:15698919457152": false,
     "Iannicelli 1872:15698919555456": false,
     "Iannicelli 1872:15698919719296": false,
-    "Iannicelli 1872:15698919883136": true,
+    "Iannicelli 1872:15698919883136": false,
     "Iannicelli 1872:15667022004608": true,
     "Iannicelli 1872:15941253235072": true,
     "Iannicelli 1872:15535461138816": true,
@@ -1512,8 +1513,8 @@
   ],
   "ultime_marche": [
     "festina",
-    "festina",
     "seiko",
+    "festina",
     "festina"
   ]
 }
